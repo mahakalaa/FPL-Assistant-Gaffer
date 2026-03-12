@@ -1,18 +1,18 @@
-# ⚽ FPL Assistant Gaffer: An AI-Orchestrated Decision Engine
+# FPL Assistant Gaffer: An AI-Orchestrated Decision Engine
 
 A multi-agent Python system designed to optimize Fantasy Premier League transfers by merging quantitative performance metrics with qualitative real-time injury news.
 
-## 🚀 The Product Vision
+## The Product Vision
 As a Product Manager, I built this tool to solve "Information Overload" in FPL. The system acts as a **Decision Support Layer**, filtering 800+ players into a high-signal "Top Prospects" list and cross-referencing them with automated web-scraped injury reports.
 
-## 🛠️ The Technical Stack
+## The Tech Stack
 * **Engine:** Python 3.12
 * **Data Ingestion:** Official FPL API (`bootstrap-static`)
 * **Web Intelligence:** Firecrawl (for automated injury scraping & Entity Extraction)
 * **Logic Layer:** Persistent AI instructions (`.cursorrules`) implementing a "Logic of Luck" framework.
 * **Automation:** GitHub Actions (scheduled weekly reports)
 
-## 🧠 Key Features & Logic
+## Key Features & Logic
 ### 1. The Quant Filter
 Reduces the search space by 95% by filtering for:
 * `chance_of_playing_next_round == 100`
