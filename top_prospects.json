@@ -1,0 +1,233 @@
+[
+  {
+    "web_name": "Gabriel",
+    "now_cost": 72,
+    "form": "5.8",
+    "ep_next": "6.8",
+    "total_points": 164
+  },
+  {
+    "web_name": "J.Timber",
+    "now_cost": 63,
+    "form": "5.4",
+    "ep_next": "6.4",
+    "total_points": 148
+  },
+  {
+    "web_name": "Saka",
+    "now_cost": 98,
+    "form": "5.8",
+    "ep_next": "6.8",
+    "total_points": 130
+  },
+  {
+    "web_name": "Rice",
+    "now_cost": 74,
+    "form": "5.2",
+    "ep_next": "6.2",
+    "total_points": 160
+  },
+  {
+    "web_name": "Hincapie",
+    "now_cost": 51,
+    "form": "5.6",
+    "ep_next": "6.6",
+    "total_points": 70
+  },
+  {
+    "web_name": "Anthony",
+    "now_cost": 50,
+    "form": "6.0",
+    "ep_next": "5.5",
+    "total_points": 100
+  },
+  {
+    "web_name": "Hannibal",
+    "now_cost": 47,
+    "form": "5.8",
+    "ep_next": "5.3",
+    "total_points": 49
+  },
+  {
+    "web_name": "Senesi",
+    "now_cost": 50,
+    "form": "5.5",
+    "ep_next": "6.0",
+    "total_points": 126
+  },
+  {
+    "web_name": "Van den Berg",
+    "now_cost": 45,
+    "form": "5.2",
+    "ep_next": "5.7",
+    "total_points": 83
+  },
+  {
+    "web_name": "Damsgaard",
+    "now_cost": 56,
+    "form": "5.8",
+    "ep_next": "6.3",
+    "total_points": 85
+  },
+  {
+    "web_name": "Gomez",
+    "now_cost": 49,
+    "form": "5.8",
+    "ep_next": "5.8",
+    "total_points": 79
+  },
+  {
+    "web_name": "Welbeck",
+    "now_cost": 61,
+    "form": "5.2",
+    "ep_next": "5.2",
+    "total_points": 92
+  },
+  {
+    "web_name": "Palmer",
+    "now_cost": 106,
+    "form": "6.2",
+    "ep_next": "6.7",
+    "total_points": 92
+  },
+  {
+    "web_name": "Sarr",
+    "now_cost": 63,
+    "form": "5.2",
+    "ep_next": "5.2",
+    "total_points": 90
+  },
+  {
+    "web_name": "Wharton",
+    "now_cost": 50,
+    "form": "5.2",
+    "ep_next": "5.2",
+    "total_points": 90
+  },
+  {
+    "web_name": "Strand Larsen",
+    "now_cost": 61,
+    "form": "5.2",
+    "ep_next": "5.2",
+    "total_points": 61
+  },
+  {
+    "web_name": "Dewsbury-Hall",
+    "now_cost": 51,
+    "form": "5.2",
+    "ep_next": "4.2",
+    "total_points": 112
+  },
+  {
+    "web_name": "Branthwaite",
+    "now_cost": 53,
+    "form": "5.2",
+    "ep_next": "4.2",
+    "total_points": 24
+  },
+  {
+    "web_name": "Ndiaye",
+    "now_cost": 62,
+    "form": "5.2",
+    "ep_next": "4.2",
+    "total_points": 100
+  },
+  {
+    "web_name": "Iwobi",
+    "now_cost": 64,
+    "form": "6.8",
+    "ep_next": "6.8",
+    "total_points": 91
+  },
+  {
+    "web_name": "Mac Allister",
+    "now_cost": 63,
+    "form": "6.8",
+    "ep_next": "7.3",
+    "total_points": 76
+  },
+  {
+    "web_name": "Ekitiké",
+    "now_cost": 91,
+    "form": "5.2",
+    "ep_next": "5.7",
+    "total_points": 123
+  },
+  {
+    "web_name": "Semenyo",
+    "now_cost": 83,
+    "form": "8.2",
+    "ep_next": "8.7",
+    "total_points": 172
+  },
+  {
+    "web_name": "Aït-Nouri",
+    "now_cost": 57,
+    "form": "6.5",
+    "ep_next": "7.0",
+    "total_points": 43
+  },
+  {
+    "web_name": "O'Reilly",
+    "now_cost": 51,
+    "form": "9.0",
+    "ep_next": "9.5",
+    "total_points": 123
+  },
+  {
+    "web_name": "Rodrigo",
+    "now_cost": 63,
+    "form": "5.2",
+    "ep_next": "5.7",
+    "total_points": 53
+  },
+  {
+    "web_name": "B.Fernandes",
+    "now_cost": 101,
+    "form": "6.2",
+    "ep_next": "6.7",
+    "total_points": 166
+  },
+  {
+    "web_name": "Šeško",
+    "now_cost": 73,
+    "form": "6.5",
+    "ep_next": "7.0",
+    "total_points": 89
+  },
+  {
+    "web_name": "Gibbs-White",
+    "now_cost": 73,
+    "form": "5.5",
+    "ep_next": "5.5",
+    "total_points": 122
+  },
+  {
+    "web_name": "Ballard",
+    "now_cost": 46,
+    "form": "5.2",
+    "ep_next": "5.2",
+    "total_points": 114
+  },
+  {
+    "web_name": "Gray",
+    "now_cost": 48,
+    "form": "5.2",
+    "ep_next": "4.7",
+    "total_points": 53
+  },
+  {
+    "web_name": "Diouf",
+    "now_cost": 40,
+    "form": "6.0",
+    "ep_next": "5.5",
+    "total_points": 79
+  },
+  {
+    "web_name": "Souček",
+    "now_cost": 57,
+    "form": "5.2",
+    "ep_next": "4.7",
+    "total_points": 73
+  }
+]
